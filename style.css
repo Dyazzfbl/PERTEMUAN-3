@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 20px;
+    background-color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+nav h1 {
+    color: red;
+}
+
+.navbar_item {
+    display: flex;
+    list-style-type: none;
+    width: 350px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar_item li a {
+    text-decoration: none;
+    color: red;
+}
+
+#about {
+    padding: 50px;
+}
+
+#about h1 {
+    color: red;
+    font-size: 80px;
+    margin-bottom: 10px;
+}
+
+.paragraph {
+    width: 500px;
+    text-align: justify;
+    padding-left: 20px;
+}
+
+.deskripsi {
+    display: flex;
+}
+
+#gallery {
+    padding: 50px;
+    background-color: peachpuff;
+}
+
+#gallery h1 {
+    color: red;
+    font-size: 80px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.cards {
+    border: 2px solid black;
+}
+
+.card {
+    width: 300px;
+    line-height: 20px;
+    padding: 10px;
+}
+
+.card h3 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.card p {
+    text-align: justify;
+}
